@@ -1,0 +1,459 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.h-wrap {
+  width: 100%;
+  background-color: black;
+  padding: 10px;
+  color: white;
+  overflow: hidden;
+}
+.h-move {
+  display: flex;
+  position: relative;
+  top: 0;
+  right: 0;
+
+  animation-name: slidesmove;
+  animation-duration: 15s;
+  animation-iteration-count: infinite;
+  animation-delay: 5s;
+  /* animation-play-state: paused 5s; */
+
+}
+.h-slide {
+  width: 100%;
+  flex-shrink: 0;
+}
+@keyframes slidesmove{
+  0% { right: 0; }
+  33% { right: 100%; }
+  63% { right: 200%; }
+  66% { right: 300%; }
+  100%{right: 300%;}
+  
+}
+
+.h-slide {
+  font-family: sans-serif;
+  font-size: small;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: bold;
+}
+.h-slide a {
+  color: grey;
+}
+
+header .navbar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  padding: 67px 40px 20px 40px;
+  position: relative;
+  border-bottom: 1px solid #b3aeae;
+  background-color: white;
+
+}
+header .navbar .item1 {
+  position: absolute;
+  top: 23px;
+    left: 50px;
+}
+header .navbar .item1 img {
+  mix-blend-mode: multiply;
+}
+header .navbar .item1 p {
+  position: absolute;
+  left: 38px;
+  top: 7px;
+  font-size: medium;
+  font-family: sans-serif;
+  text-transform: uppercase;
+}
+header .navbar .item2 img {
+  width: 145px;
+  top: 31px;
+  left: 561px;
+  height: 35px;
+  position: absolute;
+}
+header .navbar .item3 {
+  position: absolute;
+  right: 57px;
+  top: 23px;
+}
+header .navbar .item3 img {
+  mix-blend-mode: multiply;
+  margin: 0pc 5px 0px 0px;
+}
+
+
+hr {
+  color: #bbb8b8;
+  background-color: #bbb8b8;
+}
+
+.heading p {
+  margin: 12px 100px 12px 112px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: small;
+}
+
+.heading img {
+  margin: 0px 0px -6px 0px;
+  mix-blend-mode: multiply;
+}
+.heading span {
+  color: #bbb8b8;
+}
+
+.heading hr {
+  width: 83%;
+  margin-left: 111px;
+  color: #bbb8b8;
+  background-color: #bbb8b8;
+}
+.help-btn {
+  position: relative;
+  position: fixed;
+  right: 0;
+  border-radius: -10px;
+  border-radius: 44px;
+  margin: 490px 23px 0px 0px;
+  padding: 44px 93px 0px 10px;
+  text-align: center;
+  line-height: 50px;
+  display: inline-block;
+  background-color: black;
+  color: white;
+}
+
+.help-btn p {
+  display: inline;
+  font-weight: bold;
+  position: absolute;
+  margin: -46px 19px 0px 0px;
+  right: 0;
+  font-size: medium;
+  font-weight: bold;
+}
+
+.help-btn img {
+  display: inline;
+  position: absolute;
+  left: 0;
+  margin: -35px 0px 0px 18px;
+}
+
+.side-box {
+  width: 210px;
+  height: 252px;
+  position: relative;
+  display: inline-block;
+  left: 94px;
+  top: 57px;
+}
+.side-box .item {
+  margin-bottom: 38px;
+}
+.side-box .item p {
+  margin: 12px 24px -12px 37px;
+  font-family: sans-serif;
+  text-transform: uppercase;
+  display: inline;
+  font-size: small;
+  left: 0;
+  position: absolute;
+}
+.side-box .item img {
+  transform: rotate(90deg);
+  margin: 9px 0px 0px 6px;
+  position: absolute;
+  color: black;
+}
+
+.grid {
+  display: grid;
+  grid-template-rows: 438px 438px 438px;
+  grid-template-columns: 275px 275px 275px;
+  margin: -223px 0px 0px 342px;
+  grid-gap: 33px;
+  border: 1ps solid black;
+}
+
+.grid .item .pointer{
+  cursor: pointer;
+}
+
+.grid .item {
+  height: 369px;
+  width: 275px;
+}
+
+.grid .item .image {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/41_0cac26f2-fb76-45be-9341-e7fb32bd941b.jpg?v=1667472255);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/39_fdb49017-74e6-4f14-921c-da2d864f2ff6.jpg?v=1667472255);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+
+.grid .item .image img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+
+.grid .item .image1 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/70_5384a128-bcfc-4b82-ab7d-82c8bb8af35d.jpg?v=1666768250);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image1:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/71_d1fe0026-a806-4a0c-b811-b3cb74f36077.jpg?v=1666768250);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image1 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image2 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/38_d38c4465-2d97-4418-b678-41b923d11ffb.jpg?v=1667472017);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image2:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/34_216e0149-a3b2-4e2a-b0e5-d0baaf870cce.jpg?v=1667649428);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image2 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image3 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/65_10.jpg?v=1666437602);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image3:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/66_11.jpg?v=1666437602);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image3 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image4 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/40_193e06c3-f2a6-4168-b254-b352cdb1f1e7.jpg?v=1666437784);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image4:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/36_57a8b636-07c2-4102-9667-a875c66be1ef.jpg?v=1666437784);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image4 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image5 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/26_fb1c43e7-8e53-47ac-a29c-b409a1741537.jpg?v=1667455471);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image5:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/28_05c28f5c-6ee3-4e3b-aae5-2ebc8aaf597d.jpg?v=1667455471);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image5 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image6 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/33_ffea99a8-a843-4f2a-bab3-a2acf4080995.jpg?v=1667472084);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image6:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/29_68b40c02-e87c-42a9-89fb-baa09da63e81.jpg?v=1667649531);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image6 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image7 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/32_15.jpg?v=1664971378);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image7:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/31_17.jpg?v=1664971378);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image7 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+.grid .item .image8 {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/41_ca0cb511-34f4-4b3c-8df8-0b60c9c50535.jpg?v=1666424481);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grid .item .image8:hover {
+  height: 369px;
+  width: 260px;
+  background-image: url(https://cdn.shopify.com/s/files/1/2277/5269/products/42_de046098-1de7-48fa-a39c-7738c0da93ab.jpg?v=1666424481);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s;
+}
+.grid .item .image8 img{
+  mix-blend-mode: multiply;
+  margin: 5px;
+}
+
+.grid .item p {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 9px;
+  font-size: small;
+}
+.grid .item h3 {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 6px;
+}
+.grid .item .desc {
+  font-size: x-small;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 6px;
+}
+
+
+
+
+.container-3 {
+    width: 100%;
+    background-color: #f6f2f2;
+  }
+  
+  .container-3 .div1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 27px;
+    margin: 55px 55px 0px 55px;
+  }
+  .container-3 .div1 a {
+    color: #8a8a8a;
+    text-transform: uppercase;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 14px;
+    text-decoration: none;
+  }
+  
+  .container-3 .div1 a:hover {
+    color: black;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+  }
+  
+  .container-3 .div2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 0px 33px 0px;
+  }
+  .container-3 .div2 img {
+    margin: 0px 14px 0px 9px;
+    mix-blend-mode: multiply;
+  }
+  
+  footer {
+    background-color: black;
+    padding: 9px;
+    margin: 0;
+  }
+  
+  footer p {
+    font-size: 15px;
+    color: white;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  

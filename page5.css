@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr 44%;
+  grid-template-rows: 1fr;
+}
+.container-left {
+  position: relative;
+  margin: 60px 44px 0px 59px;
+}
+.container-left .logo {
+  width: 269px;
+  height: 60px;
+  position: absolute;
+  left: 28px;
+}
+.container-left .navbar {
+  position: absolute;
+  top: 73px;
+  left: -6px;
+}
+.container-left .navbar ul {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+.container-left .navbar li {
+  display: inline;
+  float: left;
+  text-transform: capitalize;
+  font-family: sans-serif;
+  font-size: small;
+}
+.container-left .navbar li p {
+  padding: 1px 0px 0px 32px;
+}
+.container-left .navbar li img {
+  position: absolute;
+  top: -1px;
+  padding-left: 8px;
+  mix-blend-mode: multiply;
+}
+.container-left .navbar a {
+  color: #1878b9;
+  text-decoration: none;
+}
+.container-left .navbar span {
+  color: grey;
+}
+.email-block {
+  position: absolute;
+  top: 110px;
+  left: 24px;
+  font-family: sans-serif;
+}
+.email-block .p1 {
+  font-size: 18px;
+  font-weight: 100;
+  margin: 0px 218px 10px 0px;
+  display: inline;
+}
+.email-block .p2 {
+  font-size: smaller;
+  display: inline;
+}
+.email-block .p2 a {
+  text-decoration: none;
+}
+.email-block input[type="email"] {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 572px;
+  margin: 18px 0;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.email-block input[type="email"]:focus {
+  border: 3px solid #1878b9;
+}
+.email-block .p3 {
+  font-size: smaller;
+  display: inline;
+}
+
+.shipping-block {
+  top: 241px;
+  left: 21px;
+  position: absolute;
+}
+.shipping-block .p1 {
+  font-size: 18px;
+  font-weight: 100;
+  margin: 0px 218px 10px 0px;
+  display: inline;
+  text-transform: capitalize;
+  font-family: sans-serif;
+}
+.shipping-block select#country {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 572px;
+  margin: 18px 0;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block select#country:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .name {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 282px;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block .name:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .lname {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 284px;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block .lname:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block input[type="address"] {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 572px;
+  margin: 18px 0;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block input[type="address"]:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .apartment {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 572px;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block .apartment:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .city {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 284px;
+  margin: 18px 0;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block .city:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .zipcode {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 284px;
+  margin: 18px 0;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block .zipcode:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .phone {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  width: 572px;
+  border: 1px solid #aba8a8;
+  box-sizing: border-box;
+  outline: none;
+}
+.shipping-block .phone:focus {
+  border: 3px solid #1878b9;
+}
+.shipping-block .p2 {
+  font-size: small;
+  font-family: sans-serif;
+  margin: 18px 0px;
+}
+.shipping-block .return a {
+  color: #1878b9;
+  text-decoration: none;
+  font-size: small;
+  font-family: sans-serif;
+  text-transform: capitalize;
+  position: absolute;
+  top: 443px;
+}
+.shipping-block .btn {
+  display: inline;
+  position: absolute;
+  top: 429px;
+  right: 12px;
+  padding: 21px 37px;
+  background-color: #1878b9;
+  color: white;
+  border: 0;
+  border-radius: 2px;
+}
+hr {
+  position: absolute;
+  top: 782px;
+  width: 594px;
+  color:grey;
+}
+.footer {
+  position: absolute;
+  top: 803px;
+  left: -1px;
+  padding: -3px;
+  padding: -11px 0;
+  padding: 0px 0px 21px 0px;
+}
+.footer ul {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+.footer li {
+  display: inline;
+  float: left;
+  text-transform: capitalize;
+  font-family: sans-serif;
+  font-size: small;
+}
+.footer li a {
+  text-decoration: none;
+  padding-left: 24px;
+  color: #1878b9;
+}
